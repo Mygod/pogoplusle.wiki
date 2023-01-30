@@ -25,5 +25,5 @@
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
 
 * ✓: Confirmed working.
-* 🤖: Working from partial testing.
+* 🤖: Working from partial testing on [BrowserStack](https://email.browserstack.com/c/eJwljEtuwyAQQE9T77D4DeAFZ4mAGRyU2DSAZfX2Re36fcgLY0EIBSAW9BAB7VK8UeiU1hk0x_iQKsjItykZQkqKWy1sdmsvSK_yYbnR56JzsIzsu-LVKfQh2BHKqdjeiE6GYDeILm1MdgvjS3Oa-L3OtD-R-mtN9ViePrgtoI2UuBMpCjBSa0hWO4pamqyXt7_ve42t3p1aHyH9l80fP3vFPi4sdd73v_skv_bLR70).
 * ✘: User reported not working. Need help testing.
