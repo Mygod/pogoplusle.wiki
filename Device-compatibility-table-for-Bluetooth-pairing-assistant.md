@@ -15,9 +15,14 @@
 | realme GT 2 Pro | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
 | Samsung Galaxy Note10+ | 12 | v1.0.0 | ✓ |
+| Samsung Galaxy Note20 5G | 10 | v1.0.0 | 🚧 |
+| Samsung Galaxy Note20 Ultra 5G | 10 | v1.0.0 | 🚧 |
 | Samsung Galaxy S9 | 8 | v1.0.0 | 🚧 |
 | Samsung Galaxy S9 | 9 | v1.0.0 | ✘ |
 | Samsung Galaxy S9+ | 9 | v1.0.0 | 🚧 |
+| Samsung Galaxy S10 | 9 | v1.0.0 | 🚧 |
+| Samsung Galaxy S10+ | 9 | v1.0.0 | 🚧 |
+| Samsung Galaxy S20 | 10 | v1.0.0 | 🚧 |
 | Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
 | Samsung Galaxy S21 Ultra 5G | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 | 12 | v1.0.0 | 🤖 |
@@ -38,15 +43,10 @@ Explanations for the "working" field.
 Unable to test on BrowserStack due to security patch too old:
 Galaxy Note10 v9.0
 Galaxy Note10+ v9.0
-Galaxy Note20 v10.0
-Galaxy Note20 Ultra v10.0
-Galaxy S10+ v9.0
 Galaxy S10e v9.0
-Galaxy S20 v10.0
 Galaxy S20+ v10.0
 Galaxy S20 Ultra v10.0
 
 Unable to test on BrowserStack due to not having nearby Bluetooth devices:
-Galaxy S10 v9.0
 Galaxy S20 v11.0
 -->
