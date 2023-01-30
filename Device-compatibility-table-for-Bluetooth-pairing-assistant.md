@@ -5,6 +5,7 @@
 | Google Pixel 5 | 13 | v1.0.0 | ✓ |
 | Google Pixel 5a 5G | 13 | v1.0.0 | ✓ |
 | Google Pixel 6 | 13 | v1.0.0 | ✓ |
+| Google Pixel 6 Pro | 13 | v1.0.0 | ✓ |
 | Google Pixel 6a | 13 | v1.0.0 | ✓ |
 | Google Pixel 7 | 13 | v1.0.0 | ✓ |
 | Google Pixel 7 Pro | 13 | v1.0.0 | ✓ |
@@ -15,6 +16,8 @@
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
 | Samsung Galaxy Note10+ | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy S9 | 9 | v1.0.0 | ✘ |
+| Samsung Galaxy S9+ | 9 | v1.0.0 | `AccessibilityService` bugged |
+| Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
 | Samsung Galaxy S21 Ultra 5G | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 | 12 | v1.0.0 | 🤖 |
 | Samsung Galaxy S22 | 13 | v1.0.0 | ✓ |
@@ -24,6 +27,26 @@
 | Sony Xperia 5 | 11 | v1.0.0 | ✓ |
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
 
+Explanations for the "working" field.
 * ✓: Confirmed working.
 * 🤖: Working from partial testing on [BrowserStack](https://email.browserstack.com/c/eJwljEtuwyAQQE9T77D4DeAFZ4mAGRyU2DSAZfX2Re36fcgLY0EIBSAW9BAB7VK8UeiU1hk0x_iQKsjItykZQkqKWy1sdmsvSK_yYbnR56JzsIzsu-LVKfQh2BHKqdjeiE6GYDeILm1MdgvjS3Oa-L3OtD-R-mtN9ViePrgtoI2UuBMpCjBSa0hWO4pamqyXt7_ve42t3p1aHyH9l80fP3vFPi4sdd73v_skv_bLR70).
 * ✘: User reported not working. Need help testing.
+* Other: Android system seems bugged. See description.
+
+<!--
+Unable to test on BrowserStack due to security patch too old:
+Galaxy Note10 v9.0
+Galaxy Note10+ v9.0
+Galaxy Note20 v10.0
+Galaxy Note20 Ultra v10.0
+Galaxy S9 v8.0
+Galaxy S10+ v9.0
+Galaxy S10e v9.0
+Galaxy S20 v10.0
+Galaxy S20+ v10.0
+Galaxy S20 Ultra v10.0
+
+Unable to test on BrowserStack due to not having nearby Bluetooth devices:
+Galaxy S10 v9.0
+Galaxy S20 v11.0
+-->
