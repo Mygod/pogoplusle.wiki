@@ -15,7 +15,7 @@
 | realme GT 2 Pro | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
 | Samsung Galaxy Note10+ | 12 | v1.0.0 | ✓ |
-| Samsung Galaxy S9 | 9 | v1.0.0 | ✓ |
+| Samsung Galaxy S9 | 9 | v1.0.1 | ✓ |
 | Samsung Galaxy S9 | 10 | v1.0.1 | 🤖 |
 | Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
 | Samsung Galaxy S21 Ultra 5G | 13 | v1.0.0 | ✓ |
