@@ -15,7 +15,8 @@
 | realme GT 2 Pro | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
 | Samsung Galaxy Note10+ | 12 | v1.0.0 | ✓ |
-| Samsung Galaxy S9 | 9 | v1.0.0 | ✘ |
+| Samsung Galaxy S9 | 9 | v1.0.0 | ? |
+| Samsung Galaxy S9 | 10 | v1.0.1 | 🤖 |
 | Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
 | Samsung Galaxy S21 Ultra 5G | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 | 12 | v1.0.0 | 🤖 |
@@ -28,7 +29,8 @@
 
 Explanations for the "working" field.
 * ✓: Confirmed working.
-* 🤖: Working from partial testing on [BrowserStack](https://email.browserstack.com/c/eJwljEtuwyAQQE9T77D4DeAFZ4mAGRyU2DSAZfX2Re36fcgLY0EIBSAW9BAB7VK8UeiU1hk0x_iQKsjItykZQkqKWy1sdmsvSK_yYbnR56JzsIzsu-LVKfQh2BHKqdjeiE6GYDeILm1MdgvjS3Oa-L3OtD-R-mtN9ViePrgtoI2UuBMpCjBSa0hWO4pamqyXt7_ve42t3p1aHyH9l80fP3vFPi4sdd73v_skv_bLR70).
+* 🤖: Working from partial testing on either [BrowserStack](https://email.browserstack.com/c/eJwljEtuwyAQQE9T77D4DeAFZ4mAGRyU2DSAZfX2Re36fcgLY0EIBSAW9BAB7VK8UeiU1hk0x_iQKsjItykZQkqKWy1sdmsvSK_yYbnR56JzsIzsu-LVKfQh2BHKqdjeiE6GYDeILm1MdgvjS3Oa-L3OtD-R-mtN9ViePrgtoI2UuBMpCjBSa0hWO4pamqyXt7_ve42t3p1aHyH9l80fP3vFPi4sdd73v_skv_bLR70) or Sauce Labs.
+* ?: User reported not working. It is believed to be fixed in a later update but unconfirmed.
 * ✘: User reported not working. Need help testing.
 
 <!--
