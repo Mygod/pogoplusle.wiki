@@ -27,6 +27,9 @@
 | Sony Xperia 5 | 11 | v1.0.0 | ✓ |
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
 
+"App version" only indicates the version that was tested to be good.
+Installing a later version would probably also work just fine.
+
 Explanations for the "working" field.
 * ✓: Confirmed working.
 * 🤖: Working from partial testing on either [BrowserStack](https://email.browserstack.com/c/eJwljEtuwyAQQE9T77D4DeAFZ4mAGRyU2DSAZfX2Re36fcgLY0EIBSAW9BAB7VK8UeiU1hk0x_iQKsjItykZQkqKWy1sdmsvSK_yYbnR56JzsIzsu-LVKfQh2BHKqdjeiE6GYDeILm1MdgvjS3Oa-L3OtD-R-mtN9ViePrgtoI2UuBMpCjBSa0hWO4pamqyXt7_ve42t3p1aHyH9l80fP3vFPi4sdd73v_skv_bLR70) or Sauce Labs.
