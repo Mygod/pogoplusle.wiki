@@ -2,6 +2,7 @@
 | ------ | --------------- | ----------- | :-----: |
 | ASUS ROG Phone 5 | 12 | v1.0.0 | ✓ |
 | Google Pixel 4 XL | 13 | v1.0.0 | ✓ |
+| Google Pixel 4a (5G) | 11 | v1.0.0 | ✓ |
 | Google Pixel 4a (5G) | 13 | v1.0.0 | ✓ |
 | Google Pixel 5 | 13 | v1.0.0 | ✓ |
 | Google Pixel 5a 5G | 13 | v1.0.0 | ✓ |
