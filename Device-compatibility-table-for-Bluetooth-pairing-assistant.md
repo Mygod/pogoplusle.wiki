@@ -41,6 +41,8 @@ Explanations for the "working" field.
 * ?: User reported not working. It is believed to be fixed in a later update but unconfirmed.
 * ✘: User reported not working. Need help testing.
 
+This compatibility table is only for non-root method. The root method should in principle work on any Android phone model with root.
+
 <!--
 * 🚧: Android system seems bugged when testing on [BrowserStack](https://email.browserstack.com/c/eJwljEtuwyAQQE9T77D4DeAFZ4mAGRyU2DSAZfX2Re36fcgLY0EIBSAW9BAB7VK8UeiU1hk0x_iQKsjItykZQkqKWy1sdmsvSK_yYbnR56JzsIzsu-LVKfQh2BHKqdjeiE6GYDeILm1MdgvjS3Oa-L3OtD-R-mtN9ViePrgtoI2UuBMpCjBSa0hWO4pamqyXt7_ve42t3p1aHyH9l80fP3vFPi4sdd73v_skv_bLR70). It is likely that a subsequent system update has fixed the issue.
 
