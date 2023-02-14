@@ -24,6 +24,7 @@
 | Samsung Galaxy Note20 Ultra 5G | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy S9 | 9 | v1.0.1 | ✓ |
 | Samsung Galaxy S9 | 10 | v1.0.1 | 🤖 |
+| Samsung Galaxy S10+ | 12 | v1.0.1 | ✓ |
 | Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
 | Samsung Galaxy S21 Ultra 5G | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 | 12 | v1.0.0 | 🤖 |
