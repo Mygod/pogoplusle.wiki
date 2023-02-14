@@ -17,6 +17,7 @@
 | OnePlus 7 Pro | 11 | v1.0.0 | ✓ |
 | OnePlus 10 Pro 5G | 13 | v1.0.0 | ✓ |
 | OnePlus Nord2 5G | 12 | v1.0.0 | ✓ |
+| Oppo A96 | 11 | v1.0.1 | 🤖 |
 | Oppo Reno 10X Zoom | 10 | v1.0.0 | ✓ |
 | realme GT 2 Pro | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
@@ -52,4 +53,5 @@ This compatibility table is only for non-root method. The root method should in 
 
 Unable to test on BrowserStack due to not having nearby Bluetooth devices:
 Galaxy S20 v11.0
+Vivo Y21 v11.0
 -->
