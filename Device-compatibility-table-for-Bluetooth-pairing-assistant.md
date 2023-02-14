@@ -32,6 +32,7 @@
 | Sony Xperia 1 | 11 | v1.0.0 | ✓ |
 | Sony Xperia 5 | 11 | v1.0.0 | ✓ |
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
+| Xiaomi POCO F3 | 12 | v1.0.1 | ✓ |
 
 "App version" only indicates the version that was tested to be good.
 Installing a later version would probably also work just fine.
