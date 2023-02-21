@@ -34,6 +34,7 @@
 | Samsung Galaxy S22 | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 Ultra | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy Tab S8 | 12 | v1.0.0 | 🤖 |
+| Samsung Galaxy Z Flip4 | 13 | v1.0.1 | ✓ |
 | Sony Xperia 1 | 11 | v1.0.0 | ✓ |
 | Sony Xperia 5 | 11 | v1.0.0 | ✓ |
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
