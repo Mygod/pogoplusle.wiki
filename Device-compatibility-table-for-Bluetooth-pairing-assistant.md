@@ -2,6 +2,7 @@
 | ------ | --------------- | ----------- | :-----: |
 | ASUS ROG Phone 5 | 12 | v1.0.0 | ✓ |
 | ASUS ROG Phone 6 (AI2201) | 12L | v1.0.1 | ✓ |
+| DOOGEE V10 | 11 | v1.0.1 | ✓ |
 | DOOGEE X95 Pro | 10 | v1.0.1 | ✓ |
 | Google Pixel 4 XL | 13 | v1.0.0 | ✓ |
 | Google Pixel 4a (5G) | 11 | v1.0.1 | ✓ |
