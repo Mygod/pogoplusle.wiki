@@ -18,12 +18,14 @@
 | Motorola moto g52 | 12 | v1.0.0 | ✓ |
 | OnePlus 6 | 11 | v1.0.0 | ✓ |
 | OnePlus 7 Pro | 11 | v1.0.0 | ✓ |
+| OnePlus 7 Pro | 12 | v1.0.1 | ✓ |
 | OnePlus 10 Pro 5G | 13 | v1.0.0 | ✓ |
 | OnePlus Nord2 5G | 12 | v1.0.0 | ✓ |
 | Oppo A96 | 11 | v1.0.1 | 🤖 |
 | Oppo Reno 10X Zoom | 10 | v1.0.0 | ✓ |
 | realme GT 2 Pro | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
+| Samsung Galaxy A52s 5G | 13 | v1.0.1 | ✓ |
 | Samsung Galaxy Note10+ | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy Note20 Ultra 5G | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy S9 | 9 | v1.0.1 | ✓ |
