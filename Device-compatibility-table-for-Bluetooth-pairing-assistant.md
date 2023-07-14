@@ -16,6 +16,7 @@
 | Google Pixel 7 Pro | 13 | v1.0.0 | ✓ |
 | Huawei Y9 (2019) | 9 | v1.0.1 | 🤖 |
 | Motorola moto g52 | 12 | v1.0.0 | ✓ |
+| Nothing Phone (1) | 13 | v1.1.3 | ✓ |
 | OnePlus 6 | 11 | v1.0.0 | ✓ |
 | OnePlus 7 Pro | 11 | v1.0.0 | ✓ |
 | OnePlus 7 Pro | 12 | v1.0.1 | ✓ |
@@ -46,6 +47,7 @@
 | Sony Xperia 5 | 11 | v1.0.0 | ✓ |
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
 | Xiaomi POCO F3 | 12 | v1.0.1 | ✓ |
+| Xiaomi Redmi K20 Pro | 13 | v1.1.1 | ✓ |
 
 "App version" only indicates the version that was tested to be good.
 Installing a later version would probably also work just fine.
