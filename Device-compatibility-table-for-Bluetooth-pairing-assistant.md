@@ -14,6 +14,7 @@
 | Google Pixel 6a | 13 | v1.0.0 | ✓ |
 | Google Pixel 7 | 13 | v1.0.0 | ✓ |
 | Google Pixel 7 Pro | 13 | v1.0.0 | ✓ |
+| Honor Magic5 Pro | 13 | v1.2.0 | English only? |
 | Huawei Y9 (2019) | 9 | v1.0.1 | 🤖 |
 | Motorola moto g52 | 12 | v1.0.0 | ✓ |
 | Nothing Phone (1) | 13 | v1.1.3 | ✓ |
