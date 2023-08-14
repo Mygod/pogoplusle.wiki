@@ -49,6 +49,7 @@
 | Xiaomi 12T Pro | 12 | v1.0.0 | ✓ |
 | Xiaomi POCO F3 | 12 | v1.0.1 | ✓ |
 | Xiaomi Redmi K20 Pro | 13 | v1.1.1 | ✓ |
+| Xiaomi Redmi Note 9 Pro | 12 | v1.2.1 | ✓ |
 
 "App version" only indicates the version that was tested to be good.
 Installing a later version would probably also work just fine.
