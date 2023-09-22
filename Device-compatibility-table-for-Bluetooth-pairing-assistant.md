@@ -42,6 +42,7 @@
 | Samsung Galaxy S22 | 12 | v1.0.0 | 🤖 |
 | Samsung Galaxy S22 | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 Ultra | 13 | v1.0.0 | ✓ |
+| Samsung Galaxy S23 Ultra | 13 | v1.2.1 | ✓ |
 | Samsung Galaxy Tab S8 | 12 | v1.0.0 | 🤖 |
 | Samsung Galaxy Z Flip4 | 13 | v1.0.1 | ✓ |
 | Samsung Galaxy Z Fold4 | 13 | v1.0.1 | ✓ |
