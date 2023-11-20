@@ -17,6 +17,7 @@
 | Google Pixel 7 Pro | 13 | v1.0.0 | ✓ |
 | Honor Magic5 Pro | 13 | v1.2.0 | English only? |
 | Huawei Y9 (2019) | 9 | v1.0.1 | 🤖 |
+| LGE LG V60 ThinQ | 13 | v1.2.2 | ✘ |
 | Motorola moto g52 | 12 | v1.0.0 | ✓ |
 | Nothing Phone (1) | 13 | v1.1.3 | ✓ |
 | OnePlus 6 | 11 | v1.0.0 | ✓ |
@@ -29,6 +30,7 @@
 | Oppo Reno 10X Zoom | 10 | v1.0.0 | ✓ |
 | realme GT 2 Pro | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy A21s | 11 | v1.0.0 | ✓ |
+| Samsung Galaxy A31 | 12 | v1.2.2 | ✓ |
 | Samsung Galaxy A52s 5G | 13 | v1.0.1 | ✓ |
 | Samsung Galaxy Note10+ | 12 | v1.0.0 | ✓ |
 | Samsung Galaxy Note20 Ultra 5G | 12 | v1.0.0 | ✓ |
