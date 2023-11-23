@@ -37,6 +37,7 @@
 | Samsung Galaxy Note20 Ultra 5G | 13 | v1.0.1 | ✓ |
 | Samsung Galaxy S9 | 9 | v1.0.1 | ✓ |
 | Samsung Galaxy S9 | 10 | v1.0.1 | 🤖 |
+| Samsung Galaxy S10e | 12 | v1.3.0 | ✓ |
 | Samsung Galaxy S10+ | 12 | v1.0.1 | ✓ |
 | Samsung Galaxy S20 Ultra 5G | 13 | v1.2.1 | ✓ |
 | Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
@@ -44,7 +45,7 @@
 | Samsung Galaxy S21 Ultra 5G | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S22 | 12 | v1.0.0 | 🤖 |
 | Samsung Galaxy S22 | 13 | v1.0.0 | ✓ |
-| Samsung Galaxy S22+ | 13 | v1.3.0 | ✓ |
+| Samsung Galaxy S22+ | 13 | v1.2.1 | ✓ |
 | Samsung Galaxy S22 Ultra | 13 | v1.0.0 | ✓ |
 | Samsung Galaxy S23+ | 14 | v1.3.0 | ✓ |
 | Samsung Galaxy S23 Ultra | 13 | v1.2.1 | ✓ |
@@ -57,6 +58,7 @@
 | Xiaomi POCO F3 | 12 | v1.0.1 | ✓ |
 | Xiaomi Redmi K20 Pro | 13 | v1.1.1 | ✓ |
 | Xiaomi Redmi Note 9 Pro | 12 | v1.2.1 | ✓ |
+| Xiaomi Redmi Note 12 Pro+ 5G | 13 | v1.3.0 | ✓ |
 
 "App version" only indicates the version that was tested to be good.
 Installing a later version would probably also work just fine.
