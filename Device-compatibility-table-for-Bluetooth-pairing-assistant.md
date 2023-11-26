@@ -10,6 +10,7 @@
 | Google Pixel 5 | 13 | v1.0.0 | ✓ |
 | Google Pixel 5a 5G | 13 | v1.0.0 | ✓ |
 | Google Pixel 6 | 13 | v1.0.0 | ✓ |
+| Google Pixel 6 | 14 | v1.3.1 | ✓ |
 | Google Pixel 6 Pro | 13 | v1.0.0 | ✓ |
 | Google Pixel 6a | 13 | v1.0.0 | ✓ |
 | Google Pixel 7 | 13 | v1.0.0 | ✓ |
