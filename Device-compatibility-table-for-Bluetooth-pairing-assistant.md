@@ -25,6 +25,8 @@
 | OnePlus 7 Pro | 11 | v1.0.0 | ✓ |
 | OnePlus 7 Pro | 12 | v1.0.1 | ✓ |
 | OnePlus 10 Pro 5G | 13 | v1.0.0 | ✓ |
+| OnePlus 11 | 14 | v1.3.5 | ✓ |
+| OnePlus 12 | 14 | v1.3.5 | ✓ |
 | OnePlus Nord2 5G | 12 | v1.0.0 | ✓ |
 | OnePlus Nord CE 5G | 12 | v1.1.0 | ✓ |
 | Oppo A96 | 11 | v1.0.1 | 🤖 |
