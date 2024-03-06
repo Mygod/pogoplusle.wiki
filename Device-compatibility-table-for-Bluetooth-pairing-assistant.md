@@ -43,6 +43,7 @@
 | Samsung Galaxy S9 | 10 | v1.0.1 | 🤖 |
 | Samsung Galaxy S10e | 12 | v1.3.0 | ✓ |
 | Samsung Galaxy S10+ | 12 | v1.0.1 | ✓ |
+| Samsung Galaxy S20 FE 5G | 13 | v1.3.5 | ✓ |
 | Samsung Galaxy S20 Ultra 5G | 13 | v1.2.1 | ✓ |
 | Samsung Galaxy S21 5G | 11 | v1.0.0 | 🤖 |
 | Samsung Galaxy S21 5G | 13 | v1.0.1 | ✓ |
